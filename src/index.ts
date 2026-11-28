@@ -6,6 +6,8 @@ export { FlexPreview } from "./components/FlexPreview";
 export type { LineChatFrameProps } from "./components/LineChatFrame";
 export { LineChatFrame } from "./components/LineChatFrame";
 export { LineTextBubble } from "./components/LineTextBubble";
+export type { MessageSequencePreviewProps } from "./components/MessageSequencePreview";
+export { MessageSequencePreview } from "./components/MessageSequencePreview";
 
 // Editor
 export type { EditorPanelProps } from "./editor/EditorPanel";
