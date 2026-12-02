@@ -8,6 +8,8 @@ export interface LineChatFrameProps {
 	avatarUrl?: string;
 	/** フレーム幅（デフォルト: 375） */
 	width?: number;
+	/** チャット領域の高さ（デフォルト: 500） */
+	height?: number;
 }
 
 function DefaultAvatar() {
@@ -37,12 +39,13 @@ export function LineChatFrame({
 	accountName = "トーク",
 	avatarUrl,
 	width = 375,
+	height = 500,
 }: LineChatFrameProps) {
 	return (
 		<div
 			style={{
 				width,
-				minHeight: 500,
+				minHeight: height,
 				borderRadius: 12,
 				overflow: "hidden",
 				boxShadow: "0 4px 24px rgba(0,0,0,0.18)",
@@ -87,6 +90,7 @@ export function LineChatFrame({
 				style={{
 					backgroundColor: "#7B9EB0",
 					flex: 1,
+					height,
 					padding: "16px 12px",
 					display: "flex",
 					flexDirection: "column",
